@@ -1,1 +1,1 @@
-* (Installing Pagoda2 on Mac OS)[https://github.com/kharchenkolab/pagoda2/wiki/Installing-Pagoda2-for-Mac-OS]
+* [Installing Pagoda2 on Mac OS](https://github.com/kharchenkolab/pagoda2/wiki/Installing-Pagoda2-for-Mac-OS)
