@@ -8,7 +8,7 @@ or cloning the repo and installing via
 
 ```
 git clone https://github.com/kharchenkolab/pagoda2.git
-cd conos
+cd pagoda2
 R CMD build .
 R CMD install pagoda2*.tar.gz
 ```
