@@ -1,16 +1,16 @@
 Pagoda2 is currently not found on CRAN. Therefore, users must install the package from source, either using 
 
 ```
-devtools::install_github('kharchenkolab/conos')
+devtools::install_github('kharchenkolab/pagoda2')
 ```
 
 or cloning the repo and installing via
 
 ```
-git clone https://github.com/kharchenkolab/conos.git
+git clone https://github.com/kharchenkolab/pagoda2.git
 cd conos
 R CMD build .
-R CMD install conos*.tar.gz
+R CMD install pagoda2*.tar.gz
 ```
 
 When installing from source, the R package (with the associated C++ code) must compile locally. If you are a Mac OS X user, it's highly likely that you're using the `gcc` and `clang` built by Xcode. This results in some frustration for users trying to install Conos. For instance, Apple explicitly disabled OpenMP support in compilers that they ship in Xcode:
