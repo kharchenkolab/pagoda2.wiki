@@ -31,7 +31,7 @@ Therefore, we recommend installing compilers and linking to them appropriately.
 Using [Homebrew](https://brew.sh/), install the following:
 
 ```
-brew install gcc gfortran llvm
+brew install gcc gfortran llvm libomp
 ```
 
 Then, include the following in your `~/.zshrc` (or `~/.bash_profile`):
