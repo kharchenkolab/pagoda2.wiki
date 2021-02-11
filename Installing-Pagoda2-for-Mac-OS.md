@@ -1,4 +1,14 @@
-Pagoda2 is currently not found on CRAN. Therefore, users must install the package from source, either using 
+The package pagoda2 is [currently on CRAN](https://cran.r-project.org/web/packages/pagoda2/index.html). We recommend that Mac OS users install via the binaries provided there, using the command:
+
+```
+install.packages('pagoda2')
+```
+
+This is the way we would recommend users install `pagoda2`. 
+
+*********************
+
+Before pagoda2 was on CRAN, users had to install the package from source, either using 
 
 ```
 devtools::install_github('kharchenkolab/pagoda2')
@@ -66,5 +76,3 @@ FLIBS=-L$(GCCBASE)/lib/gcc/9/ -lm
 ```
 
 (If you do not have a `~/.R/Makevars` file, make one with `mkdir .R; touch Makevars`.)
-
-Once Pagoda2 is available via CRAN, Mac OS users will be able to install the binary and avoid these complications. Until then, this solution should allow users to install Pagoda2 on Mac OS. 
