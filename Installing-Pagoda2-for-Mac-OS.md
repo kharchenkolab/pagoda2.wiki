@@ -23,14 +23,14 @@ R CMD build .
 R CMD install pagoda2*.tar.gz
 ```
 
-When installing from source, the R package (with the associated C++ code) must compile locally. If you are a Mac OS X user, it's highly likely that you're using the `gcc` and `clang` built by Xcode. This results in some frustration for users trying to install Pagoda2. For instance, Apple explicitly disabled OpenMP support in compilers that they ship in Xcode:
+When installing from source, the R package (with the associated C++ code) must compile locally. If you are a Mac OS X user, it's highly likely that you're using the `gcc` and `clang` built by Xcode. This results in some frustration for users trying to install pagoda2. For instance, Apple explicitly disabled OpenMP support in compilers that they ship in Xcode:
 
 ```
 $ clang -c test_omp.c -fopenmp
 clang: error: unsupported option '-fopenmp'
 ```
 
-**Note:** OpenMP (Open Multi-Processing) is a library within Pagoda2 which supports multi-platform shared-memory multiprocessing programming in C, C++, and Fortran. 
+**Note:** OpenMP (Open Multi-Processing) is a library within pagoda2 which supports multi-platform shared-memory multiprocessing programming in C, C++, and Fortran. 
 
 There are some work arounds if you google solutions, e.g. [this Stack Overflow post](https://stackoverflow.com/questions/43595457/alternate-compiler-for-installing-r-packages-clang-error-unsupported-option)
 
